@@ -10,6 +10,22 @@ import image3 from "../Assest/image6.jpeg";
 import image4 from "../Assest/friend7.jpg";
 import image5 from "../Assest/friend6.jpg";
 import image6 from "../Assest/friend8.jpg";
+import image7 from "../Assest/friend10.jpg";
+import image8 from "../Assest/friend17.jpeg";
+import image9 from "../Assest/friend19.jpeg";
+import image10 from "../Assest/friend21.jpeg";
+import image11 from "../Assest/friendship.jpg";
+import image12 from "../Assest/friendzone.jpg";
+import image13 from "../Assest/friend3.jpg";
+import image14 from "../Assest/image8.jpg";
+import image15 from "../Assest/image5.jpeg";
+import image16 from "../Assest/friend11.jpg";
+import image17 from "../Assest/friend1.jpg";
+import image18 from "../Assest/friend7.jpg";
+import image19 from "../Assest/friend25.jpeg";
+import image20 from "../Assest/friend18.jpeg";
+import image21 from "../Assest/friend16.jpeg";
+import image22 from "../Assest/friend11.jpg";
 
 // Memoized loading spinner
 const LoadingSpinner = memo(() => (
@@ -82,7 +98,7 @@ export default function Memories() {
   const displayMemories = (memories && memories.length > 0) ? memories : [
     {
       id: 1,
-      url:image1,
+      url: image1,
       type: "image",
       caption: "The way you smile",
       date: "Always",
@@ -90,7 +106,7 @@ export default function Memories() {
     },
     {
       id: 2,
-    url:image2,
+      url: image2,
       type: "image",
       caption: "Beautiful moments",
       date: "Spring 2026",
@@ -98,15 +114,15 @@ export default function Memories() {
     },
     {
       id: 3,
-    url:image3,
+      url: image3,
       type: "image",
-      caption: "Never letting go",
-      date: "Forever",
+      caption: "Hidden cafes",
+      date: "Every Saturday",
       rotation: -4
     },
     {
       id: 4,
-      url:image4,
+      url: image4,
       type: "image",
       caption: "Chasing sunsets",
       date: "Summer Vacation",
@@ -114,19 +130,155 @@ export default function Memories() {
     },
     {
       id: 5,
-          url:image5,
+      url: image5,
       type: "image",
       caption: "Surprises",
-      date: "It' my time",
+      date: "Your day to day",
       rotation: 5
     },
     {
       id: 6,
-    url:image6,
+      url: image6,
       type: "image",
-      caption: "hiking  dates",
+      caption: "hiking dates",
       date: "Every Weekend",
       rotation: -3
+    },
+    {
+      id: 7,
+      url: image7,
+      type: "image",
+      caption: "Road trip madness",
+      date: "Summer 2026",
+      rotation: -2
+    },
+    {
+      id: 8,
+      url: image8,
+      type: "image",
+      caption: "Laughing till sunset",
+      date: "Weekend Vibes",
+      rotation: 3
+    },
+    {
+      id: 9,
+      url: image9,
+      type: "image",
+      caption: "Unexpected moments",
+      date: "Random Days",
+
+      rotation: -3
+    },
+    {
+      id: 10,
+      url: image10,
+      type: "image",
+      caption: "Random adventures",
+      date: "Anytime",
+      rotation: 4
+    },
+    {
+      id: 11,
+      url: image11,
+      type: "image",
+      caption: "Beach giggles",
+      date: "Summer Trip",
+      rotation: -1
+    },
+    {
+      id: 12,
+      url: image12,
+      type: "image",
+      caption: "Mountain vibes",
+      date: "Hiking 2026",
+      rotation: 2
+    },
+    {
+      id: 13,
+      url: image13,
+      type: "image",
+      caption: "City explorations",
+      date: "Spring Break",
+      rotation: -4
+    },
+    {
+      id: 14,
+      url: image14,
+      type: "image",
+      caption: "Funny selfies everywhere",
+      date: "Forever",
+      rotation: 5
+    },
+    {
+      id: 15,
+      url: image15,
+      type: "image",
+      caption: "Night drives",
+      date: "Late Nights",
+      rotation: -2
+    },
+    {
+      id: 16,
+      url: image16,
+      type: "image",
+      caption: "Camping chaos",
+      date: "Adventure Days",
+      rotation: 5
+    },
+    {
+      id: 17,
+      url: image17,
+      type: "image",
+      caption: "Random photo stops",
+      date: "Every Journey",
+      rotation: 3
+    },
+
+    {
+      id: 18,
+      url: image18,
+      type: "image",
+      caption: "Mountain selfies",
+      date: "Hiking 2026",
+      rotation: -2
+    }
+    ,
+
+    {
+      id: 19,
+      url: image19,
+      type: "image",
+      caption: "Late night laughter",
+      date: "Forever Nights",
+      rotation: 5
+    }
+    ,
+
+    {
+      id: 20,
+      url: image20,
+      type: "image",
+      caption: "Picnic chaos",
+      date: "Weekend Fun",
+      rotation: -4
+    }
+    ,
+
+    {
+      id: 21,
+      url: image21,
+      type: "image",
+      caption: "Train adventures",
+      date: "Spring Travel",
+      rotation: -4
+    },
+    {
+      id: 22,
+      url: image22,
+      type: "image",
+      caption: "Beach giggles",
+      date: "Summer Trip",
+      rotation: -4
     }
   ];
 
@@ -134,10 +286,10 @@ export default function Memories() {
     <div className="min-h-screen bg-gradient-to-br from-pink-100 via-purple-100 to-blue-100 relative overflow-hidden">
       {/* Simplified background effects */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-pink-200/20 via-transparent to-transparent pointer-events-none" />
-      
+
       {/* Single optimized glow */}
       <motion.div
-        animate={{ 
+        animate={{
           scale: [1, 1.1, 1],
           opacity: [0.1, 0.18, 0.1],
         }}
@@ -257,8 +409,8 @@ export default function Memories() {
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "100px", amount: 0.1 }}
-              transition={{ 
-                duration: 0.6, 
+              transition={{
+                duration: 0.6,
                 delay: index * 0.1,
                 ease: "easeOut"
               }}
