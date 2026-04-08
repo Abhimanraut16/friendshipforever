@@ -11,6 +11,18 @@ import img3 from "../Assest/friend11.jpg";
 import img4 from "../Assest/friend4.jpeg";
 import img5 from "../Assest/friend10.jpg";
 import img6 from "../Assest/friendzone.jpg";
+import img7 from "../Assest/friend12.jpg";
+import img8 from "../Assest/friend4.jpeg";
+import img9 from "../Assest/friend13.jpeg";
+import img10 from "../Assest/friend15.jpg";
+import img11 from "../Assest/friendship.jpg";
+import img12 from "../Assest/friend15.jpeg";
+import img13 from "../Assest/friend17.jpeg";
+import img14 from "../Assest/friend20.jpeg";
+import img15 from "../Assest/friend19.jpeg";
+import img16 from "../Assest/friend23.jpeg";
+import img17 from "../Assest/image6.jpeg";
+import img18 from "../Assest/friend6.jpg";
 
 
 
@@ -228,61 +240,119 @@ export default function Story() {
   const sortedStory = [
     {
       id: 1,
-      title: "The First Glance",
-      content: "From the moment our eyes met, I knew there was something extraordinary about you. Time seemed to stand still, and in that instant, everything changed.",
+      title: "First Meeting",
+      content: "The day our journey began, a simple hello turned into something special❤️",
       imageUrl: img1,
       order: 1
     },
     {
       id: 2,
-      title: "Growing Closer",
-      content: "Every conversation, every shared laugh, every quiet moment together brought us closer. I found myself looking forward to seeing you, thinking about you constantly.",
+      title: "Crazy Laughs",
+      content: "Laughing without reason, those moments still echo in my heart❤️",
       imageUrl: img2,
-      order: 2
     },
     {
       id: 3,
-      title: "Falling Deeper",
-      content: "Somewhere along the way, friendship blossomed into something more. My heart would race at the sound of your voice, and your smile became my favorite sight.",
+      title: "Unforgettable Days",
+      content: "We made memories that time can never erase❤️",
       imageUrl: img3,
-      order: 3
     },
     {
       id: 4,
-      title: "Unforgettable Moments",
-      content: "The little moments we shared became the biggest memories. Your laughter, your eyes, your presence — everything about you made my world brighter.",
+      title: "Hard Times",
+      content: "We stood together even when life was not easy❤️",
       imageUrl: img4,
-      order: 4
+    },
+    {
+      id: 18,
+      title: "Falling Deeper",
+      content: "Somewhere along the way, friendship blossomed into something more. My heart would race at the sound of your voice, and your smile became my favorite sight❤️",
+      imageUrl: img18,
     },
     {
       id: 5,
-      title: "Late Night Talks",
-      content: "Those endless chats, where time didn’t matter… just you and me sharing thoughts, dreams, and silly jokes. Those nights became my favorite part of life.",
+      title: "Forever Bond",
+      content: "No matter what happens, this friendship will never break❤️",
       imageUrl: img5,
-      order: 5
     },
     {
       id: 6,
-      title: "You Became My Habit",
-      content: "Slowly, without even realizing it, you became my daily happiness. Talking to you, thinking about you… it all felt so natural, like you were meant to be in my life.",
+      title: "Unbreakable Bond",
+      content:
+        "No matter what happens, our friendship always stands strong❤️",
       imageUrl: img6,
-      order: 6
+    },
+    {
+      id: 7,
+      title: "Through Hard Times",
+      content:
+        "We stayed together even when things were not easy❤️",
+      imageUrl: img7,
+    },
+    {
+      id: 8,
+      title: "Understanding Each Other",
+      content:
+        "Without saying much, we understood everything❤️",
+      imageUrl: img8,
+    },
+    {
+      id: 9,
+      title: "Pure Happiness",
+      content:
+        "Being with you feels like home, safe and full of happiness❤️",
+      imageUrl: img9,
     },
 
-    // {
-    //   id: 7,
-    //   title: "A Special Bond",
-    //   content: "What we have is not just friendship, not just love — it’s something rare, something pure. A bond that words can’t fully explain.",
-    //   imageUrl: img7,
-    //   order: 7
-    // },
-    // {
-    //   id: 8,
-    //   title: "Forever Feeling",
-    //   content: "No matter what happens, one thing is certain — you’ll always have a special place in my heart. Because some people are not just memories… they are forever.",
-    //   imageUrl: img8,
-    //   order: 8
-    // }
+    {
+      id: 17,
+      title: "Forever Feeling",
+      content:
+        "No matter what happens, one thing is certain — you’ll always have a special place in my heart. Because some people are not just memories… they are forever❤️",
+      imageUrl: img17,
+    },
+    {
+      id: 10,
+      title: "Forever Story",
+      content:
+        "This is not the end… our story will continue forever ❤️",
+      imageUrl: img10,
+    },
+
+
+    {
+      id: 11,
+      title: "The First Glance",
+      content:
+        "From the moment our eyes met, I knew there was something extraordinary about you. Time seemed to stand still, and in that instant, everything changed. ❤️",
+      imageUrl: img11,
+    }, {
+      id: 12,
+      title: "Growing Closer",
+      content: "Every conversation, every shared laugh, every quiet moment together brought us closer. I found myself looking forward to seeing you, thinking about you constantly. ❤️",
+      imageUrl: img12,
+    }, {
+      id: 13,
+      title: "Unforgettable Moments",
+      content: "The little moments we shared became the biggest memories. Your laughter, your eyes, your presence — everything about you made my world brighter❤️",
+      imageUrl: img13,
+    }, {
+      id: 14,
+      title: "Late Night Talks",
+      content: "Those endless chats, where time didn’t matter… just you and me sharing thoughts, dreams, and silly jokes. Those nights became my favorite part of life❤️",
+      imageUrl: img14,
+    }, {
+      id: 15,
+      title: "You Became My Habit",
+      content: "Slowly, without even realizing it, you became my daily happiness. Talking to you, thinking about you… it all felt so natural, like you were meant to be in my life❤️",
+      imageUrl: img15,
+    }, {
+      id: 16,
+      title: "A Special Bond",
+      content: "What we have is not just friendship, not just love — it’s something rare, something pure. A bond that words can’t fully explain❤️",
+      imageUrl: img16,
+    },
+
   ];
 
   return (
